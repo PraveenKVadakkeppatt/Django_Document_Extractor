@@ -5,7 +5,7 @@ from rest_framework.response import Response
 from rest_framework import status
 
 def home(request):
-    return HttpResponse("Hello World")
+    return HttpResponse("Hello Document Extractor API")
 
 
 @api_view(['POST'])
